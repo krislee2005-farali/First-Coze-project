@@ -2,9 +2,9 @@
 requires = ["nodejs-24"]
 
 [dev]
-build = ["npm", "install"]
+build = ["pnpm", "install"]
 run = ["node", "src/server/dev.cjs"]
 
 [deploy]
-build = ["npm", "install"]
+build = ["pnpm", "install"]
 run = ["node", "src/server/dev.cjs"]
