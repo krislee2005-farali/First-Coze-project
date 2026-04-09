@@ -1,0 +1,10 @@
+[project]
+requires = ["nodejs-24"]
+
+[dev]
+build = ["npm", "install"]
+run = ["node", "src/server/dev.cjs"]
+
+[deploy]
+build = ["npm", "install"]
+run = ["node", "src/server/dev.cjs"]
